@@ -135,7 +135,16 @@
         {
           "name": "Jianshui",
           "slug": "jianshui",
-          "photos": []
+          "photos": [
+            {
+              "title": "jianshui 1",
+              "file": "assets/photos/china/jianshui/jianshui-1.jpg"
+            },
+            {
+              "title": "jianshui 2",
+              "file": "assets/photos/china/jianshui/jianshui-2.jpg"
+            }
+          ]
         }
       ]
     },
@@ -146,12 +155,26 @@
         {
           "name": "Seattle",
           "slug": "seattle",
-          "photos": []
+          "photos": [
+            {
+              "title": "seattle 1",
+              "file": "assets/photos/united-states/seattle/seattle-1.jpg"
+            }
+          ]
         },
         {
           "name": "Boston",
           "slug": "boston",
-          "photos": []
+          "photos": [
+            {
+              "title": "boston 1",
+              "file": "assets/photos/united-states/boston/boston-1.jpg"
+            },
+            {
+              "title": "boston 2",
+              "file": "assets/photos/united-states/boston/boston-2.jpg"
+            }
+          ]
         }
       ]
     },
@@ -196,22 +219,50 @@
         {
           "name": "Kanchanaburi",
           "slug": "kanchanaburi",
-          "photos": []
+          "photos": [
+            {
+              "title": "kanchanaburi 1",
+              "file": "assets/photos/thailand/kanchanaburi/kanchanaburi-1.jpg"
+            },
+            {
+              "title": "kanchanaburi 2",
+              "file": "assets/photos/thailand/kanchanaburi/kanchanaburi-2.jpg"
+            }
+          ]
         },
         {
           "name": "Ayutthaya",
           "slug": "ayutthaya",
-          "photos": []
+          "photos": [
+            {
+              "title": "ayutthaya 1",
+              "file": "assets/photos/thailand/ayutthaya/ayutthaya-1.jpg"
+            }
+          ]
         },
         {
           "name": "Phuket",
           "slug": "phuket",
-          "photos": []
+          "photos": [
+            {
+              "title": "phuket 1",
+              "file": "assets/photos/thailand/phuket/phuket-1.jpg"
+            },
+            {
+              "title": "phuket 2",
+              "file": "assets/photos/thailand/phuket/phuket-2.jpg"
+            }
+          ]
         },
         {
           "name": "Hua Hin",
           "slug": "hua-hin",
-          "photos": []
+          "photos": [
+            {
+              "title": "huahin 1",
+              "file": "assets/photos/thailand/hua-hin/huahin-1.jpg"
+            }
+          ]
         }
       ]
     },
@@ -222,12 +273,22 @@
         {
           "name": "Kuala Lumpur",
           "slug": "kuala-lumpur",
-          "photos": []
+          "photos": [
+            {
+              "title": "kualalumpur 1",
+              "file": "assets/photos/malaysia/kuala-lumpur/kualalumpur-1.jpg"
+            }
+          ]
         },
         {
           "name": "Penang",
           "slug": "penang",
-          "photos": []
+          "photos": [
+            {
+              "title": "penang 1",
+              "file": "assets/photos/malaysia/penang/penang-1.jpg"
+            }
+          ]
         }
       ]
     },

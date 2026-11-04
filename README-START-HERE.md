@@ -4,7 +4,7 @@ A private, editorial-style portfolio for Bingchen Dong (董柄辰), Ph.D. studen
 
 ## Privacy first — IMPORTANT
 - **This repository is PRIVATE.** The website is **NOT** configured for public publication.
-- Changes live on the `design/private-homepage` staging branch while being reviewed.
+- The current working version lives on the `main` branch. The repository remains private and no public deployment workflow is configured.
 - Do not enable GitHub Pages, create a deployment workflow, or connect a public host until the owner explicitly approves the final launch.
 - A public website serves its HTML, CSS, JS and images to visitors even if the source repository stays private.
 - GitHub Pages from a PRIVATE repository requires GitHub Pro (or eligible paid/education plan). GitHub Free requires a public source repository; Cloudflare Pages is a possible alternative.
@@ -13,15 +13,17 @@ A private, editorial-style portfolio for Bingchen Dong (董柄辰), Ph.D. studen
 - `site/index.html` — academic homepage
 - `site/photography.html` — photography gallery
 - `site/assets/style.css` — charcoal / muted rose / mauve visual identity
-- `site/assets/portrait.webp` — optimized version of the photograph supplied by the owner
+- `site/assets/homepage.png` — the owner's original home hero image (right-hand portrait)
+- `site/assets/Bingchen_Dong_CV.pdf` — downloadable CV linked in hero, masthead, and floating navigation
 - `site/assets/photos/<country>/<city>/` — 23 city photography folders (existing photographs are preserved)
-- `site/assets/gallery-manifest.json` — indexed city-photo manifest
+- `site/assets/gallery-manifest.json` — indexed city-photo manifest (33 existing photos indexed as of 2026-11-04)
 - `data/publications.json` — reviewed publications
 - `scripts/build_gallery.py` — rebuild gallery manifest from uploaded images
 - `scripts/build_publications.py` — render journal/conference publication section
 - `scripts/sync_openalex.py` — optional ORCID-filtered suggestions; never silently publishes unreviewed records
 
-## Preview privately
+## Preview privately (no public deployment)
+Download the **main** branch as ZIP from GitHub, extract it, then open a terminal in the root folder. On Windows use `py` in place of `python` if appropriate.
 ```bash
 python -m http.server 8080 --directory site
 ```
