@@ -7,17 +7,36 @@
         {
           "name": "Sogndal",
           "slug": "sogndal",
-          "photos": []
+          "photos": [
+            {
+              "title": "sogndal 1",
+              "file": "assets/photos/norway/sogndal/sogndal-1.jpg"
+            },
+            {
+              "title": "sogndal 2",
+              "file": "assets/photos/norway/sogndal/sogndal-2.jpg"
+            }
+          ]
         },
         {
           "name": "Oslo",
           "slug": "oslo",
-          "photos": []
+          "photos": [
+            {
+              "title": "oslo 1",
+              "file": "assets/photos/norway/oslo/oslo-1.jpg"
+            }
+          ]
         },
         {
           "name": "Trondheim",
           "slug": "trondheim",
-          "photos": []
+          "photos": [
+            {
+              "title": "trondheim 1",
+              "file": "assets/photos/norway/trondheim/trondheim-1.jpg"
+            }
+          ]
         }
       ]
     },
@@ -28,41 +47,94 @@
         {
           "name": "Beijing",
           "slug": "beijing",
-          "photos": []
+          "photos": [
+            {
+              "title": "beijing 1",
+              "file": "assets/photos/china/beijing/beijing-1.jpg"
+            }
+          ]
         },
         {
           "name": "Chongqing",
           "slug": "chongqing",
-          "photos": []
+          "photos": [
+            {
+              "title": "chongqing 1",
+              "file": "assets/photos/china/chongqing/chongqing-1.jpg"
+            }
+          ]
         },
         {
           "name": "Guangzhou",
           "slug": "guangzhou",
-          "photos": []
+          "photos": [
+            {
+              "title": "guangzhou 1",
+              "file": "assets/photos/china/guangzhou/guangzhou-1.jpg"
+            }
+          ]
         },
         {
           "name": "Hong Kong",
           "slug": "hong-kong",
-          "photos": []
+          "photos": [
+            {
+              "title": "hongkong 1",
+              "file": "assets/photos/china/hong-kong/hongkong-1.jpg"
+            }
+          ]
         },
         {
           "name": "Macau",
           "slug": "macau",
-          "photos": []
+          "photos": [
+            {
+              "title": "macau 1",
+              "file": "assets/photos/china/macau/macau-1.jpg"
+            },
+            {
+              "title": "macau 2",
+              "file": "assets/photos/china/macau/macau-2.jpg"
+            }
+          ]
         },
         {
           "name": "Baoshan",
           "slug": "baoshan",
-          "photos": []
+          "photos": [
+            {
+              "title": "baoshan 1",
+              "file": "assets/photos/china/baoshan/baoshan-1.jpg"
+            }
+          ]
         },
         {
           "name": "Quanzhou",
           "slug": "quanzhou",
-          "photos": []
+          "photos": [
+            {
+              "title": "quanzhou 1",
+              "file": "assets/photos/china/quanzhou/quanzhou-1.jpg"
+            },
+            {
+              "title": "quanzhou 2",
+              "file": "assets/photos/china/quanzhou/quanzhou-2.jpg"
+            }
+          ]
         },
         {
           "name": "Ulanqab",
           "slug": "ulanqab",
+          "photos": [
+            {
+              "title": "ulanqab 1",
+              "file": "assets/photos/china/ulanqab/ulanqab-1.jpg"
+            }
+          ]
+        },
+        {
+          "name": "Jianshui",
+          "slug": "jianshui",
           "photos": []
         }
       ]
@@ -90,12 +162,30 @@
         {
           "name": "Milan",
           "slug": "milan",
-          "photos": []
+          "photos": [
+            {
+              "title": "milan 1",
+              "file": "assets/photos/italy/milan/milan-1.jpg"
+            },
+            {
+              "title": "milan 2",
+              "file": "assets/photos/italy/milan/milan-2.jpg"
+            }
+          ]
         },
         {
           "name": "Florence",
           "slug": "florence",
-          "photos": []
+          "photos": [
+            {
+              "title": "florence 1",
+              "file": "assets/photos/italy/florence/florence-1.jpg"
+            },
+            {
+              "title": "florence 2",
+              "file": "assets/photos/italy/florence/florence-2.jpg"
+            }
+          ]
         }
       ]
     },
@@ -127,7 +217,16 @@
         {
           "name": "Luang Prabang",
           "slug": "luang-prabang",
-          "photos": []
+          "photos": [
+            {
+              "title": "luangprabang 1",
+              "file": "assets/photos/laos/luang-prabang/luangprabang-1.jpg"
+            },
+            {
+              "title": "luangprabang 2",
+              "file": "assets/photos/laos/luang-prabang/luangprabang-2.jpg"
+            }
+          ]
         }
       ]
     }
