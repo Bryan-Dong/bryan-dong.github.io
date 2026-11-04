@@ -56,3 +56,13 @@ All academic website copy is in English, retaining the owner's Chinese name only
 
 ## Source-code privacy
 The current homepage uses a general description of supply chain network evolution. The repository must remain private: earlier commits may retain superseded research text in Git history. Inspect history before any change to public visibility.
+
+
+## Cycling album
+A separate "Life on two wheels" section appears on the Photography page. Upload JPG/JPEG, PNG, WebP or AVIF files into `site/assets/photos/cycling/`. A push to `main` triggers the GitHub Pages workflow and automatically regenerates the album manifest, so newly committed cycling photos appear online.
+
+## Optimized homepage portrait
+The previous ~12 MB `site/assets/homepage.png` was removed from the current branch. The hero portrait panel stays hidden until you upload a smaller image named `homepage.webp` (recommended), `homepage.avif`, `homepage.jpg`, `homepage.jpeg` or `homepage.png` to `site/assets/`. The page detects these filenames and automatically displays the first supported image it finds.
+
+## Typography
+Only two site typography roles: DM Sans for body, Cormorant Garamond for headings. Ma Shan Zheng is retained as the Chinese glyph fallback in the title font stack. Existing italics are unchanged.

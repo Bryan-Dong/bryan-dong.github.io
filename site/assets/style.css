@@ -25,7 +25,7 @@ body{background:radial-gradient(ellipse at 84% 13%,rgba(140,103,132,.10),transpa
 @media(prefers-reduced-motion:reduce){.corner-menu-panel{animation:none}.gallery-image img,.soft-button{transition:none}}
 
 
-@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600&display=swap');
+
 /* Clear editorial type and simplified navigation, November 2026 */
 body{font-size:17px;line-height:1.8}
 .header-row{min-height:90px;justify-content:flex-start}.brand{gap:17px;align-items:center;letter-spacing:normal}.brand-logo{width:56px;height:56px;object-fit:contain;display:block}.brand-identity{display:flex;flex-direction:column;gap:2px}.brand-name{font:600 17px/1.3 var(--sans);margin:0;color:#f0e7ec;letter-spacing:.08em}.brand-chinese{font:500 21px/1.5 "Noto Serif SC","Songti SC",serif;letter-spacing:.17em;color:#d5b6c7}
@@ -89,4 +89,49 @@ body{font-size:17px;line-height:1.8}
 .brand-name,.brand-chinese{font-size:12px}
 .brand-identity{gap:7px}
 .brand-logo{width:34px;height:34px;flex-basis:34px}
+}
+
+
+/* Typography refinement: one body face (DM Sans) and one display face
+   (Cormorant Garamond), retaining the calligraphic Chinese-name fallback. */
+:root{
+  --sans:"DM Sans",Arial,sans-serif;
+  --serif:"Cormorant Garamond","Ma Shan Zheng",Georgia,serif;
+  --label:var(--sans);
+}
+body,.hero-affiliation,.hero-summary,.hero-subline,.statement,.lifestyle,
+.section-note,.timeline-row p,.timeline-row .desc,.advisor-block p,
+.project-card p,.hometown-content p,.news-card>p:not(.news-date),
+.gallery-intro>p,.cycling-intro p,.footer-links,.footer-bottom{
+  font-family:var(--sans);
+}
+.hero h1,.section-main h2,.timeline-row h3,.project-card h3,.pub h4,
+.pub-header h3,.advisor-block h3,.footer-heading,.gallery-intro h1,
+.country-head h2,.city-card-title h3,.cycling-intro h2,
+.gallery-cta .cta-title,.brand-chinese,.chinese-name{
+  font-family:var(--serif);
+}
+.brand-name{font-family:var(--sans)}
+/* Preserve italics as marked up; adjust only typeface selection. */
+.hero:not(.has-portrait){grid-template-columns:minmax(0,850px);min-height:0;padding-top:72px;padding-bottom:72px}
+.hero:not(.has-portrait) .hero-visual{display:none}
+.portrait-stage img[hidden]{display:none!important}
+/* An independent cycling photo story follows the travel albums. */
+.cycling-section{position:relative;scroll-margin-top:105px;padding:62px 0 86px}
+.cycling-section::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;opacity:.38;background-repeat:repeat-x;background-size:64px 9px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='9' viewBox='0 0 64 9'%3E%3Cpath d='M0 4.5 Q8 .5 16 4.5 T32 4.5 T48 4.5 T64 4.5' fill='none' stroke='%23ba91a7' stroke-width='1'/%3E%3C/svg%3E")}
+.cycling-intro{max-width:790px;margin-bottom:28px}
+.cycling-intro h2{font-size:clamp(46px,5.2vw,70px);font-weight:700;line-height:1.2;letter-spacing:-.04em;margin:0 0 16px;color:#f0e7e9}
+.cycling-intro h2 em{color:#d5b0c1;font-weight:400}
+.cycling-intro p{font-size:clamp(17px,1.7vw,20px);line-height:1.75;color:#d2c5ce;margin:0}
+.cycling-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.cycling-image img{height:clamp(200px,23vw,300px)}
+.cycling-empty{padding:45px 30px;border:1px dashed rgba(203,165,186,.37);background:linear-gradient(110deg,rgba(102,73,99,.18),rgba(36,34,43,.16));color:#d4c1cd;font-size:17px;text-align:center}
+@media(max-width:800px){
+  .hero:not(.has-portrait){padding-top:48px;padding-bottom:53px}
+  .cycling-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cycling-section{padding-top:55px;padding-bottom:66px}
+}
+@media(max-width:510px){
+  .cycling-grid{grid-template-columns:1fr}
+  .cycling-image img{height:250px}
 }
