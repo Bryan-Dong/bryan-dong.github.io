@@ -175,6 +175,11 @@
               "file": "assets/photos/united-states/boston/boston-2.jpg"
             }
           ]
+        },
+        {
+          "name": "Beaverton, Oregon",
+          "slug": "beaverton",
+          "photos": []
         }
       ]
     },
