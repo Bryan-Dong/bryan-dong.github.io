@@ -8,7 +8,7 @@
 .cycling-intro{max-width:790px;margin-bottom:28px}
 .cycling-intro h2{font-family:var(--serif);font-size:clamp(46px,5.2vw,70px);font-weight:700;line-height:1.2;letter-spacing:-.04em;margin:0 0 16px;color:#f0e7e9}
 .cycling-intro h2 em{color:#d5b0c1;font-weight:400}
-.cycling-intro p{font-size:clamp(17px,1.7vw,20px);line-height:1.75;color:#d2c5ce;margin:0}
+.cycling-intro p{font-family:var(--serif);font-size:clamp(26px,2.8vw,34px);font-weight:400;font-style:normal;line-height:1.4;letter-spacing:-.01em;color:#e3d6dd;margin:0}
 .cycling-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .cycling-image img{height:clamp(200px,23vw,300px)}
 .cycling-empty{padding:45px 30px;border:1px dashed rgba(203,165,186,.37);background:linear-gradient(110deg,rgba(102,73,99,.18),rgba(36,34,43,.16));color:#d4c1cd;font-size:17px;text-align:center}
