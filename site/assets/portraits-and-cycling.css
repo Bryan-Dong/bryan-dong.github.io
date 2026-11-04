@@ -1,0 +1,23 @@
+/* Portrait and Cycling layout; retain the original editorial typography. */
+.hero:not(.has-portrait){grid-template-columns:minmax(0,850px);min-height:0;padding-top:72px;padding-bottom:72px}
+.hero:not(.has-portrait) .hero-visual{display:none}
+.portrait-stage img[hidden]{display:none!important}
+/* An independent cycling photo story follows the travel albums. */
+.cycling-section{position:relative;scroll-margin-top:105px;padding:62px 0 86px}
+.cycling-section::before{content:"";position:absolute;top:0;left:0;right:0;height:9px;opacity:.38;background-repeat:repeat-x;background-size:64px 9px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='9' viewBox='0 0 64 9'%3E%3Cpath d='M0 4.5 Q8 .5 16 4.5 T32 4.5 T48 4.5 T64 4.5' fill='none' stroke='%23ba91a7' stroke-width='1'/%3E%3C/svg%3E")}
+.cycling-intro{max-width:790px;margin-bottom:28px}
+.cycling-intro h2{font-family:var(--serif);font-size:clamp(46px,5.2vw,70px);font-weight:700;line-height:1.2;letter-spacing:-.04em;margin:0 0 16px;color:#f0e7e9}
+.cycling-intro h2 em{color:#d5b0c1;font-weight:400}
+.cycling-intro p{font-size:clamp(17px,1.7vw,20px);line-height:1.75;color:#d2c5ce;margin:0}
+.cycling-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.cycling-image img{height:clamp(200px,23vw,300px)}
+.cycling-empty{padding:45px 30px;border:1px dashed rgba(203,165,186,.37);background:linear-gradient(110deg,rgba(102,73,99,.18),rgba(36,34,43,.16));color:#d4c1cd;font-size:17px;text-align:center}
+@media(max-width:800px){
+  .hero:not(.has-portrait){padding-top:48px;padding-bottom:53px}
+  .cycling-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cycling-section{padding-top:55px;padding-bottom:66px}
+}
+@media(max-width:510px){
+  .cycling-grid{grid-template-columns:1fr}
+  .cycling-image img{height:250px}
+}

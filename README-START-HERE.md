@@ -65,4 +65,4 @@ A separate "Life on two wheels" section appears on the Photography page. Upload 
 The previous ~12 MB `site/assets/homepage.png` was removed from the current branch. The hero portrait panel stays hidden until you upload a smaller image named `homepage.webp` (recommended), `homepage.avif`, `homepage.jpg`, `homepage.jpeg` or `homepage.png` to `site/assets/`. The page detects these filenames and automatically displays the first supported image it finds.
 
 ## Typography
-Only two site typography roles: DM Sans for body, Cormorant Garamond for headings. Ma Shan Zheng is retained as the Chinese glyph fallback in the title font stack. Existing italics are unchanged.
+Typography is restored to the exact previous setup of commit 1db60ed: the original style.css and Google Fonts imports (Cormorant Garamond, DM Sans, and Ma Shan Zheng). The separate portraits-and-cycling.css supplies only the newly added photo/cycling layout. Existing italic treatments are preserved.
