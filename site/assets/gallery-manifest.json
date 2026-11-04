@@ -207,6 +207,27 @@
           "name": "Phuket",
           "slug": "phuket",
           "photos": []
+        },
+        {
+          "name": "Hua Hin",
+          "slug": "hua-hin",
+          "photos": []
+        }
+      ]
+    },
+    {
+      "name": "Malaysia",
+      "slug": "malaysia",
+      "cities": [
+        {
+          "name": "Kuala Lumpur",
+          "slug": "kuala-lumpur",
+          "photos": []
+        },
+        {
+          "name": "Penang",
+          "slug": "penang",
+          "photos": []
         }
       ]
     },

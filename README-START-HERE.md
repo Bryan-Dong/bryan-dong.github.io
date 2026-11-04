@@ -14,7 +14,7 @@ A private, editorial-style portfolio for Bingchen Dong (董柄辰), Ph.D. studen
 - `site/photography.html` — photography gallery
 - `site/assets/style.css` — charcoal / muted rose / mauve visual identity
 - `site/assets/portrait.webp` — optimized version of the photograph supplied by the owner
-- `site/assets/photos/<country>/<city>/` — 19 photography folders, empty for now
+- `site/assets/photos/<country>/<city>/` — 23 city photography folders (existing photographs are preserved)
 - `site/assets/gallery-manifest.json` — indexed city-photo manifest
 - `data/publications.json` — reviewed publications
 - `scripts/build_gallery.py` — rebuild gallery manifest from uploaded images

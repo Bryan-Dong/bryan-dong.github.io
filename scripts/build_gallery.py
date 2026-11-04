@@ -5,7 +5,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 PHOTOS=ROOT/"site"/"assets"/"photos"
 OUT=ROOT/"site"/"assets"/"gallery-manifest.json"
-COUNTRIES=[["Norway","norway",[["Sogndal","sogndal"],["Oslo","oslo"],["Trondheim","trondheim"]]],["China","china",[["Beijing","beijing"],["Chongqing","chongqing"],["Guangzhou","guangzhou"],["Hong Kong","hong-kong"],["Macau","macau"],["Baoshan","baoshan"],["Quanzhou","quanzhou"],["Ulanqab","ulanqab"],["Jianshui","jianshui"]]],["United States","united-states",[["Seattle","seattle"],["Boston","boston"]]],["Italy","italy",[["Milan","milan"],["Florence","florence"]]],["Thailand","thailand",[["Kanchanaburi","kanchanaburi"],["Ayutthaya","ayutthaya"],["Phuket","phuket"]]],["Laos","laos",[["Luang Prabang","luang-prabang"]]]]
+COUNTRIES=[["Norway","norway",[["Sogndal","sogndal"],["Oslo","oslo"],["Trondheim","trondheim"]]],["China","china",[["Beijing","beijing"],["Chongqing","chongqing"],["Guangzhou","guangzhou"],["Hong Kong","hong-kong"],["Macau","macau"],["Baoshan","baoshan"],["Quanzhou","quanzhou"],["Ulanqab","ulanqab"],["Jianshui","jianshui"]]],["United States","united-states",[["Seattle","seattle"],["Boston","boston"]]],["Italy","italy",[["Milan","milan"],["Florence","florence"]]],["Thailand","thailand",[["Kanchanaburi","kanchanaburi"],["Ayutthaya","ayutthaya"],["Phuket","phuket"],["Hua Hin","hua-hin"]]],["Malaysia","malaysia",[["Kuala Lumpur","kuala-lumpur"],["Penang","penang"]]],["Laos","laos",[["Luang Prabang","luang-prabang"]]]]
 EXT={".jpg",".jpeg",".png",".webp",".avif"}
 result={"countries":[]}
 for country,slug,cities in COUNTRIES:
