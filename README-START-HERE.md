@@ -53,3 +53,6 @@ Optional: provide an OpenAlex API key locally as `OPENALEX_API_KEY` and run `pyt
 5. Only after explicit approval, choose GitHub Pages (eligible private-repository plan) or a private-repository-compatible host and publish.
 
 All academic website copy is in English, retaining the owner's Chinese name only as requested.
+
+## Source-code privacy
+The current homepage uses a general description of supply chain network evolution. The repository must remain private: earlier commits may retain superseded research text in Git history. Inspect history before any change to public visibility.
