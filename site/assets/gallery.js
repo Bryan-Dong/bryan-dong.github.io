@@ -13,9 +13,9 @@
         let content=city.photos.length?'<div class="photo-grid">'+city.photos.map(p=>'<button class="gallery-image" type="button" data-file="'+escapeText(p.file)+'" data-title="'+escapeText(p.title)+'" aria-label="View '+escapeText(p.title)+'"><img loading="lazy" decoding="async" src="'+escapeText(p.file)+'" alt="'+escapeText(p.title)+', '+escapeText(city.name)+'"><span class="gallery-photo-caption">'+escapeText(p.title)+'</span></button>').join('')+'</div>':'<div class="empty-album"><span>Selected photos coming soon</span></div>';
         return '<article class="city-card" id="city-'+escapeText(country.slug)+'-'+escapeText(city.slug)+'">'+content+'<div class="city-card-title"><h3>'+escapeText(city.name)+'</h3><span>'+city.photos.length+' PHOTOS</span></div></article>';
       }).join('');
-      return '<section class="country-block" id="country-'+escapeText(country.slug)+'"><div class="country-head"><h2><span class="country-index">'+String(i+1).padStart(2,'0')+' / </span>'+escapeText(country.name)+'</h2><p>'+country.cities.length+' CITIES</p></div><div class="cities-grid">'+cities+'</div></section>';
+      return '<section class="country-block" id="country-'+escapeText(country.slug)+'"><div class="country-head"><h2>'+escapeText(country.name)+'</h2><p>'+country.cities.length+' CITIES</p></div><div class="cities-grid">'+cities+'</div></section>';
     }).join('');
-    document.getElementById('gallery-total').textContent=String(total).padStart(2,'0')+' PHOTOGRAPHS';
+    
     root.addEventListener('click',e=>{const b=e.target.closest('.gallery-image');if(!b)return;pic.src=b.dataset.file;pic.alt=b.dataset.title;cap.textContent=b.dataset.title;viewer.showModal();});
     viewer.querySelector('.viewer-close').addEventListener('click',()=>viewer.close());
     viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close();});
