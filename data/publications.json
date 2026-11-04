@@ -1,0 +1,87 @@
+{
+  "orcid": "0009-0007-8573-6330",
+  "researchgate": "https://www.researchgate.net/profile/Bingchen-Dong",
+  "note": "Curated by author; manuscript newly accepted in Communications Engineering is shown in News, not counted as published. ORCID and DOI should be checked by owner.",
+  "publications": [
+    {
+      "year": 2026,
+      "type": "journal",
+      "title": "Topology-Aware Restoration Route Planning Under Coverage Dependency for Resilient Base Station Networks",
+      "authors": [
+        "Bingchen Dong",
+        "Yunyang Liu",
+        "Zhenglin Liang"
+      ],
+      "venue": "IEEE Transactions on Automation Science and Engineering",
+      "doi": "10.1109/TASE.2026.3743058"
+    },
+    {
+      "year": 2026,
+      "type": "journal",
+      "title": "Geometry-informed modeling and evaluation of coverage resilience in complex communication networks",
+      "authors": [
+        "Bingchen Dong",
+        "Zhenglin Liang"
+      ],
+      "venue": "Applied Network Science, 11, Article 28",
+      "doi": "10.1007/s41109-026-00784-5"
+    },
+    {
+      "year": 2026,
+      "type": "journal",
+      "title": "Amplified topic coupling and polarization by higher-order interactions in multidimensional opinion dynamics",
+      "authors": [
+        "Bingchen Dong",
+        "Qiang Zhang",
+        "Zhenglin Liang"
+      ],
+      "venue": "Chaos: An Interdisciplinary Journal of Nonlinear Science, 36(9), 093111",
+      "doi": "10.1063/5.0337453"
+    },
+    {
+      "year": 2026,
+      "type": "journal",
+      "title": "A novel tree search-based method for robust data-driven discovery of governing equations in complex network dynamics",
+      "authors": [
+        "Bingchen Dong",
+        "Zhenglin Liang"
+      ],
+      "venue": "Nonlinear Dynamics, 114(5)",
+      "doi": "10.1007/s11071-025-12161-5"
+    },
+    {
+      "year": 2026,
+      "type": "journal",
+      "title": "A novel method for reliability design of multi-tier circular (k, Smin)-out-of-(n1, ..., nm, S): G balanced systems subject to external disturbances",
+      "authors": [
+        "Bingchen Dong",
+        "Zhenglin Liang"
+      ],
+      "venue": "Reliability Engineering & System Safety, 266, 111621",
+      "doi": "10.1016/j.ress.2025.111621"
+    },
+    {
+      "year": 2025,
+      "type": "conference",
+      "title": "Detect as You Fly: Using Attention-based YOLOv10 for Automatic Fault Detection of Transmission Line Insulators",
+      "authors": [
+        "Nuo Li",
+        "Bingchen Dong",
+        "Zhenglin Liang"
+      ],
+      "venue": "IEEE International Conference on Automation Science and Engineering (CASE), pp. 3056–3061",
+      "url": "https://dblp.org/rec/conf/case/LiDL25"
+    },
+    {
+      "year": 2023,
+      "type": "conference",
+      "title": "Modeling Stochastic Deterioration by Chloride Ion Erosion Through Sparse Identification of Nonlinear Dynamics",
+      "authors": [
+        "Bingchen Dong",
+        "Zhenglin Liang"
+      ],
+      "venue": "IEEE International Conference on Software Quality, Reliability, and Security Companion (QRS-C), pp. 257–262",
+      "doi": "10.1109/QRS-C60940.2023.00113"
+    }
+  ]
+}

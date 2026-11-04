@@ -1,0 +1,135 @@
+{
+  "countries": [
+    {
+      "name": "Norway",
+      "slug": "norway",
+      "cities": [
+        {
+          "name": "Sogndal",
+          "slug": "sogndal",
+          "photos": []
+        },
+        {
+          "name": "Oslo",
+          "slug": "oslo",
+          "photos": []
+        },
+        {
+          "name": "Trondheim",
+          "slug": "trondheim",
+          "photos": []
+        }
+      ]
+    },
+    {
+      "name": "China",
+      "slug": "china",
+      "cities": [
+        {
+          "name": "Beijing",
+          "slug": "beijing",
+          "photos": []
+        },
+        {
+          "name": "Chongqing",
+          "slug": "chongqing",
+          "photos": []
+        },
+        {
+          "name": "Guangzhou",
+          "slug": "guangzhou",
+          "photos": []
+        },
+        {
+          "name": "Hong Kong",
+          "slug": "hong-kong",
+          "photos": []
+        },
+        {
+          "name": "Macau",
+          "slug": "macau",
+          "photos": []
+        },
+        {
+          "name": "Baoshan",
+          "slug": "baoshan",
+          "photos": []
+        },
+        {
+          "name": "Quanzhou",
+          "slug": "quanzhou",
+          "photos": []
+        },
+        {
+          "name": "Ulanqab",
+          "slug": "ulanqab",
+          "photos": []
+        }
+      ]
+    },
+    {
+      "name": "United States",
+      "slug": "united-states",
+      "cities": [
+        {
+          "name": "Seattle",
+          "slug": "seattle",
+          "photos": []
+        },
+        {
+          "name": "Boston",
+          "slug": "boston",
+          "photos": []
+        }
+      ]
+    },
+    {
+      "name": "Italy",
+      "slug": "italy",
+      "cities": [
+        {
+          "name": "Milan",
+          "slug": "milan",
+          "photos": []
+        },
+        {
+          "name": "Florence",
+          "slug": "florence",
+          "photos": []
+        }
+      ]
+    },
+    {
+      "name": "Thailand",
+      "slug": "thailand",
+      "cities": [
+        {
+          "name": "Kanchanaburi",
+          "slug": "kanchanaburi",
+          "photos": []
+        },
+        {
+          "name": "Ayutthaya",
+          "slug": "ayutthaya",
+          "photos": []
+        },
+        {
+          "name": "Phuket",
+          "slug": "phuket",
+          "photos": []
+        }
+      ]
+    },
+    {
+      "name": "Laos",
+      "slug": "laos",
+      "cities": [
+        {
+          "name": "Luang Prabang",
+          "slug": "luang-prabang",
+          "photos": []
+        }
+      ]
+    }
+  ]
+}
