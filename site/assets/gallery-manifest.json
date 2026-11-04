@@ -312,5 +312,9 @@
         }
       ]
     }
-  ]
+  ],
+  "cycling": {
+    "name": "Cycling",
+    "photos": []
+  }
 }

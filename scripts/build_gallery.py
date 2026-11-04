@@ -24,5 +24,17 @@ for country,slug,cities in COUNTRIES:
                 photos.append({"title":label or "Selected photograph","file":quote(p.relative_to(ROOT/"site").as_posix(),safe="/-._~")})
         group["cities"].append({"name":name,"slug":city_slug,"photos":photos})
     result["countries"].append(group)
+# Cycling photos are indexed separately from the geographic albums.
+CYCLING=PHOTOS/'cycling'
+CYCLING.mkdir(parents=True,exist_ok=True)
+if not (CYCLING/'.gitkeep').exists():
+    (CYCLING/'.gitkeep').write_text('Keep this cycling album directory in Git.\n',encoding='utf-8')
+from urllib.parse import quote
+cycling_photos=[]
+for p in sorted(CYCLING.iterdir(),key=lambda x:x.name.lower()):
+    if p.is_file() and p.suffix.lower() in EXT and not p.name.startswith('.'):
+        label=p.stem.replace('_',' ').replace('-',' ').strip()
+        cycling_photos.append({'title':label or 'Cycling photograph','file':quote(p.relative_to(ROOT/'site').as_posix(),safe='/-._~')})
+result['cycling']={'name':'Cycling','photos':cycling_photos}
 OUT.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-print("Indexed",sum(len(x["photos"]) for c in result["countries"] for x in c["cities"]),"photographs in",sum(len(c["cities"]) for c in result["countries"]),"cities")
+print("Indexed",sum(len(x["photos"]) for c in result["countries"] for x in c["cities"])+len(cycling_photos),"photographs, including",len(cycling_photos),"cycling photos")
