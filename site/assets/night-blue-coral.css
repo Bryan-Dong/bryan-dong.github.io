@@ -303,3 +303,6 @@ html,body{background:#02070A!important;background-image:none!important}
   box-shadow:none;
   filter:none;
 }
+
+/* Highlight the homepage author in publication bylines. */
+.pub-authors .self-author{font-weight:700;color:#FFFFFF}
