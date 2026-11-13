@@ -199,3 +199,6 @@ a:hover{transition:color .2s}
 @media (prefers-reduced-motion:reduce){
   .gallery-cta:hover{filter:none}
 }
+
+/* Keep navigation balanced after removing decorative arrows. */
+.corner-menu-panel a{grid-template-columns:23px minmax(0,1fr)}
