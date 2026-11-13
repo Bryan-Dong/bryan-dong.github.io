@@ -1,0 +1,201 @@
+/* Midnight black + blue + coral, November 2026.
+   Color-only theme; preserves the original site's typefaces, font sizes,
+   spacing, responsive layout, italic text, and photo galleries. */
+:root {
+  --night: #02070A;
+  --blue: #0297DE;
+  --coral: #FC734D;
+  --bg: #02070A;
+  --bg2: #02070A;
+  --panel: #02070A;
+  --ink: #FFFFFF;
+  --cream: #FFFFFF;
+  --paper: #FFFFFF;
+  --text: #FFFFFF;
+  --muted: rgba(255,255,255,.86);
+  --soft: rgba(255,255,255,.72);
+  --line: rgba(2,151,222,.31);
+  --pink: #FC734D;
+  --lilac: #0297DE;
+  --rose-ink: #FC734D;
+  --rose-soft: #FC734D;
+}
+html {background-color:var(--night)}
+body {
+  background-color:var(--night);
+  background-image:
+    radial-gradient(ellipse at 88% 12%,rgba(2,151,222,.30) 0%,rgba(2,151,222,.08) 30%,transparent 58%),
+    radial-gradient(ellipse at 6% 73%,rgba(2,151,222,.17),transparent 47%),
+    radial-gradient(ellipse at 90% 90%,rgba(252,115,77,.085),transparent 42%),
+    linear-gradient(135deg,#02070A,#02070A 46%,rgba(2,151,222,.085) 74%,#02070A);
+  background-attachment:fixed;
+  color:#fff;
+}
+::selection{background:var(--coral);color:var(--night)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--coral);outline-offset:4px}
+a:hover{transition:color .2s}
+.ambient-one{background:var(--blue);opacity:.27}
+
+/* Identity, navigation, and buttons */
+.site-header{background:rgba(2,7,10,.91);border-bottom:1px solid rgba(2,151,222,.35)}
+.brand-name,.hero h1,.section-main h2,.gallery-intro h1,.country-head h2,
+.timeline-row h3,.project-card h3,.pub-header h3,.pub h4,.city-card-title h3,
+.footer-heading,.cycling-intro h2{color:#fff}
+.brand-chinese,.chinese-name,.brand-point,.title-dot{color:var(--coral)}
+.hero h1 i,.section-main h2 em,.gallery-intro h1 em,
+.gallery-page .gallery-intro h1 em,.footer-heading em,.cycling-intro h2 em,
+.hero-summary em{color:var(--coral)}
+.hero-affiliation,.hero-affiliation span,.hero-summary,.hero-subline,
+.hero-secondary-links,.hero-secondary-links a,
+.section-note,.statement,.timeline-row p,.timeline-row .desc,
+.project-card p,.award-row p,.news-card>p,.news-card .news-caption,
+.pub-authors,.pub-venue,.hometown-content p,.hometown-content p+p,
+.gallery-intro>p,.gallery-page .gallery-intro>p,.cycling-intro p,
+.footer-links,.footer-bottom,.footer-bottom a{color:#fff}
+.hero-summary em{font-style:italic}
+.hero-secondary-links a:hover,.inline-link:hover,.footer-links a:hover,
+.footer-bottom a:hover,.section-note a:hover,.quiet-link:hover{color:var(--coral)}
+.hero-secondary-links>span{color:rgba(255,255,255,.65)}
+.soft-button{background:var(--coral);color:var(--night);border:1px solid var(--coral)}
+.soft-button:hover{background:#fff;color:var(--night)}
+.inline-link{color:#fff;border-bottom-color:var(--blue)}
+.pulse,.news-orb{background:var(--coral);box-shadow:0 0 0 5px rgba(252,115,77,.13)}
+.eyebrow,.section-topline,.section-rail,.work-note,.card-index{color:var(--coral)}
+.corner-menu-trigger,.corner-menu-feature{
+  color:#fff;background:rgba(2,7,10,.95);
+  border-color:rgba(2,151,222,.54);
+}
+.corner-menu-trigger:hover,.corner-menu-feature:hover,
+.corner-menu-details[open]>.corner-menu-trigger{
+  color:var(--coral);background:rgba(2,7,10,.98);border-color:var(--coral);
+}
+.corner-menu-feature{color:var(--coral)}
+.trigger-icon span{background:var(--coral)}
+.trigger-plus{color:var(--coral)}
+.corner-menu-panel{
+  background:rgba(2,7,10,.98);
+  border-color:rgba(2,151,222,.60);
+  box-shadow:0 24px 60px rgba(2,7,10,.45);
+}
+.corner-menu-heading{color:var(--coral);border-bottom-color:rgba(2,151,222,.35)}
+.corner-menu-panel a{color:#fff;border-bottom-color:rgba(255,255,255,.18)}
+.corner-menu-panel a:hover,.corner-menu-panel a>span:first-child,
+.corner-menu-panel a>span:last-child{color:var(--coral)}
+
+/* Main visual and editorial sections */
+.portrait-stage{
+  background:linear-gradient(140deg,#02070A 8%,#0297DE 100%);
+  border-color:rgba(2,151,222,.68);
+  box-shadow:0 30px 85px rgba(2,7,10,.36),0 0 35px rgba(2,151,222,.10);
+}
+.portrait-stage:before{border-color:rgba(255,255,255,.42)}
+.portrait-overlay{background:linear-gradient(180deg,transparent 60%,rgba(2,7,10,.30) 100%)}
+.story-section:not(:last-of-type)::after,
+.cycling-section::before{
+  opacity:.65;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='9' viewBox='0 0 64 9'%3E%3Cpath d='M0 4.5 Q8 .5 16 4.5 T32 4.5 T48 4.5 T64 4.5' fill='none' stroke='%230297DE' stroke-width='1.2'/%3E%3C/svg%3E");
+}
+.keyword-row span{
+  color:#fff;
+  background:rgba(2,7,10,.24);
+  border-color:rgba(2,151,222,.57);
+}
+.timeline-date,.award-row span,.pub-date{color:var(--coral)}
+.timeline-row .micro{color:rgba(255,255,255,.84)}
+.timeline,.timeline-row,.awards-list,.award-row,.pub,.pub-header{
+  border-color:rgba(2,151,222,.25);
+}
+.advisor-block{
+  background:linear-gradient(110deg,rgba(2,151,222,.17),rgba(2,7,10,.31));
+  border-left-color:var(--coral);
+}
+.advisor-block h3,.advisor-block p{color:#fff}
+.advisor-block a,.advisor-block .advisor-link,
+.section-note a,.quiet-link,.town-link{color:var(--coral);border-bottom-color:rgba(252,115,77,.60)}
+.project-card{
+  background:linear-gradient(145deg,rgba(2,151,222,.19),rgba(2,7,10,.74));
+  border-color:rgba(2,151,222,.42);
+  box-shadow:0 10px 35px rgba(2,7,10,.16);
+}
+.project-card:hover{border-color:var(--coral)}
+.project-card h3,.project-card p{color:#fff}
+.news-card{
+  background:linear-gradient(120deg,rgba(2,151,222,.20),rgba(2,7,10,.45));
+  border-color:rgba(2,151,222,.50);
+}
+.news-card .news-date,.news-mark{color:var(--coral)}
+.news-card>p em,.news-card>p a{color:var(--coral)}
+.news-card>p a{border-bottom-color:rgba(252,115,77,.45)}
+.pub-header h3,.pub-header span,.pub h4,.pub-authors,.pub-venue,.pub-venue em{color:#fff}
+.pub-header span{color:var(--coral)}
+.hometown-panel{
+  background:linear-gradient(125deg,rgba(2,7,10,.68),rgba(2,151,222,.20));
+  border-color:rgba(2,151,222,.40);
+}
+.hometown-photo{background:var(--night)}
+.hometown-content p,.hometown-content p+p{color:#fff}
+.town-link:hover{color:#fff}
+.gallery-cta{
+  background:linear-gradient(110deg,rgba(2,151,222,.32),rgba(2,7,10,.76) 68%,rgba(2,151,222,.20));
+  color:#fff;
+  border:1px solid rgba(252,115,77,.62);
+}
+.gallery-cta:hover{filter:brightness(1.13)}
+.gallery-cta .cta-title{color:#fff}
+.cta-arrow,.cta-overline{color:var(--coral)}
+
+/* Photography, cycling, and image viewer */
+.gallery-intro{border-bottom-color:rgba(2,151,222,.38)}
+.gallery-country-nav a{
+  color:#fff;
+  border-color:rgba(2,151,222,.50);
+  background:rgba(2,7,10,.38);
+}
+.gallery-country-nav a:hover{
+  color:var(--coral);
+  background:rgba(2,151,222,.20);
+  border-color:var(--coral);
+}
+.country-head h2,.city-card-title h3{color:#fff}
+.country-head p,.country-index,.city-card-title span{color:var(--coral)}
+.city-card{
+  background:rgba(2,7,10,.61);
+  border-color:rgba(2,151,222,.38);
+}
+.gallery-image{background:rgba(2,7,10,.70)}
+.gallery-photo-caption{
+  color:#fff;
+  background:rgba(2,7,10,.80);
+  border:1px solid rgba(2,151,222,.23);
+}
+.empty-album{
+  background:radial-gradient(ellipse at 20% 18%,rgba(2,151,222,.30),transparent 55%),
+             linear-gradient(155deg,rgba(2,151,222,.21),rgba(2,7,10,.78));
+  border-bottom-color:rgba(2,151,222,.32);
+}
+.empty-album::before{border-color:rgba(2,151,222,.28)}
+.empty-album span,.loading-message,.gallery-bottom-note{color:#fff}
+.cycling-intro p{color:#fff}
+.cycling-empty{
+  background:linear-gradient(115deg,rgba(2,151,222,.19),rgba(2,7,10,.45));
+  border-color:rgba(252,115,77,.52);
+  color:#fff;
+}
+.viewer{background:#02070A;color:#fff;box-shadow:0 20px 110px rgba(2,7,10,.75)}
+.viewer::backdrop{background:rgba(2,7,10,.92)}
+.viewer-caption{color:#fff}
+.viewer-close{color:#fff;background:#02070A;border-color:var(--coral)}
+
+/* Footer */
+.site-footer{
+  background:linear-gradient(100deg,rgba(2,7,10,.97),rgba(2,151,222,.10));
+  border-top:1px solid rgba(2,151,222,.46);
+}
+.footer-heading em{color:var(--coral)}
+.footer-bottom{border-top-color:rgba(2,151,222,.32);color:rgba(255,255,255,.88)}
+.footer-links a{color:#fff}
+.footer-links a:hover{color:var(--coral)}
+
+@media (prefers-reduced-motion:reduce){
+  .gallery-cta:hover{filter:none}
+}
