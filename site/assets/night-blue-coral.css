@@ -276,3 +276,30 @@ html,body{background:#02070A!important;background-image:none!important}
  .cycling-section{padding:36px 0 48px}
  .footer-inner{padding:38px 0}
 }
+/* Homepage portrait: show the entire uploaded image, including its bottom.
+   Do not crop into a fixed-height frame or draw decorative white outlines. */
+.hero .hero-visual .portrait-stage{
+  width:100%;
+  height:auto;
+  aspect-ratio:auto;
+  overflow:visible;
+  border:none;
+  outline:none;
+  box-shadow:none;
+  background:transparent;
+}
+.hero .hero-visual .portrait-stage::before,
+.hero .hero-visual .portrait-overlay{display:none!important}
+.hero .hero-visual .portrait-stage img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:none;
+  aspect-ratio:735 / 985;
+  object-fit:contain;
+  object-position:center bottom;
+  border:none;
+  outline:none;
+  box-shadow:none;
+  filter:none;
+}
