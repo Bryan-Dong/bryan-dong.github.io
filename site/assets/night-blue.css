@@ -1,10 +1,10 @@
-/* Midnight black + blue + coral, November 2026.
+/* Midnight black + electric blue, November 2026.
    Color-only theme; preserves the original site's typefaces, font sizes,
    spacing, responsive layout, italic text, and photo galleries. */
 :root {
   --night: #02070A;
   --blue: #0297DE;
-  --coral: #D88B7B;
+  --coral: #0297DE;
   --bg: #02070A;
   --bg2: #02070A;
   --panel: #02070A;
@@ -15,10 +15,10 @@
   --muted: rgba(255,255,255,.86);
   --soft: rgba(255,255,255,.72);
   --line: rgba(2,151,222,.31);
-  --pink: #D88B7B;
+  --pink: #0297DE;
   --lilac: #0297DE;
-  --rose-ink: #D88B7B;
-  --rose-soft: #D88B7B;
+  --rose-ink: #0297DE;
+  --rose-soft: #0297DE;
 }
 html {background-color:var(--night)}
 body {
@@ -26,7 +26,7 @@ body {
   background-image:
     radial-gradient(ellipse at 88% 12%,rgba(2,151,222,.30) 0%,rgba(2,151,222,.08) 30%,transparent 58%),
     radial-gradient(ellipse at 6% 73%,rgba(2,151,222,.17),transparent 47%),
-    radial-gradient(ellipse at 90% 90%,rgba(216,139,123,.085),transparent 42%),
+    radial-gradient(ellipse at 90% 90%,rgba(2,151,222,.085),transparent 42%),
     linear-gradient(135deg,#02070A,#02070A 46%,rgba(2,151,222,.085) 74%,#02070A);
   background-attachment:fixed;
   color:#fff;
@@ -59,7 +59,7 @@ a:hover{transition:color .2s}
 .soft-button{background:var(--coral);color:var(--night);border:1px solid var(--coral)}
 .soft-button:hover{background:#fff;color:var(--night)}
 .inline-link{color:#fff;border-bottom-color:var(--blue)}
-.pulse,.news-orb{background:var(--coral);box-shadow:0 0 0 5px rgba(216,139,123,.13)}
+.pulse,.news-orb{background:var(--coral);box-shadow:0 0 0 5px rgba(2,151,222,.13)}
 .eyebrow,.section-topline,.section-rail,.work-note,.card-index{color:var(--coral)}
 .corner-menu-trigger,.corner-menu-feature{
   color:#fff;background:rgba(2,7,10,.95);
@@ -111,7 +111,7 @@ a:hover{transition:color .2s}
 }
 .advisor-block h3,.advisor-block p{color:#fff}
 .advisor-block a,.advisor-block .advisor-link,
-.section-note a,.quiet-link,.town-link{color:var(--coral);border-bottom-color:rgba(216,139,123,.60)}
+.section-note a,.quiet-link,.town-link{color:var(--coral);border-bottom-color:rgba(2,151,222,.60)}
 .project-card{
   background:linear-gradient(145deg,rgba(2,151,222,.19),rgba(2,7,10,.74));
   border-color:rgba(2,151,222,.42);
@@ -125,7 +125,7 @@ a:hover{transition:color .2s}
 }
 .news-card .news-date,.news-mark{color:var(--coral)}
 .news-card>p em,.news-card>p a{color:var(--coral)}
-.news-card>p a{border-bottom-color:rgba(216,139,123,.45)}
+.news-card>p a{border-bottom-color:rgba(2,151,222,.45)}
 .pub-header h3,.pub-header span,.pub h4,.pub-authors,.pub-venue,.pub-venue em{color:#fff}
 .pub-header span{color:var(--coral)}
 .hometown-panel{
@@ -138,7 +138,7 @@ a:hover{transition:color .2s}
 .gallery-cta{
   background:linear-gradient(110deg,rgba(2,151,222,.32),rgba(2,7,10,.76) 68%,rgba(2,151,222,.20));
   color:#fff;
-  border:1px solid rgba(216,139,123,.62);
+  border:1px solid rgba(2,151,222,.62);
 }
 .gallery-cta:hover{filter:brightness(1.13)}
 .gallery-cta .cta-title{color:#fff}
@@ -178,7 +178,7 @@ a:hover{transition:color .2s}
 .cycling-intro p{color:#fff}
 .cycling-empty{
   background:linear-gradient(115deg,rgba(2,151,222,.19),rgba(2,7,10,.45));
-  border-color:rgba(216,139,123,.52);
+  border-color:rgba(2,151,222,.52);
   color:#fff;
 }
 .viewer{background:#02070A;color:#fff;box-shadow:0 20px 110px rgba(2,7,10,.75)}
@@ -204,7 +204,7 @@ a:hover{transition:color .2s}
 .corner-menu-panel a{grid-template-columns:23px minmax(0,1fr)}
 
 /* Flat black, blue and muted coral; original typography is unchanged. */
-:root{--coral:#D88B7B;--pink:#D88B7B;--rose-ink:#D88B7B;--rose-soft:#D88B7B}
+:root{--coral:#0297DE;--pink:#0297DE;--rose-ink:#0297DE;--rose-soft:#0297DE}
 html,body{background:#02070A!important;background-image:none!important}
 .ambient,.ambient-one,.hometown-glow{display:none!important}
 .site-header{background:rgba(2,7,10,.97)}
@@ -215,7 +215,7 @@ html,body{background:#02070A!important;background-image:none!important}
   background:#06141D!important;background-image:none!important;box-shadow:none
 }
 .project-card,.news-card,.hometown-panel,.gallery-cta{border-color:rgba(2,151,222,.35)}
-.project-card:hover{border-color:#D88B7B}
+.project-card:hover{border-color:#0297DE}
 .gallery-cta:hover{filter:none;background:#0A1F2B!important}
 .city-card{background:#06141D}
 .corner-menu-panel,.corner-menu-trigger,.corner-menu-feature{background:#06141D}
@@ -224,7 +224,7 @@ html,body{background:#02070A!important;background-image:none!important}
 .gallery-country-nav a:hover{background:#0A1F2B}
 .empty-album:before{border-color:rgba(2,151,222,.24)}
 .footer-heading em,.hero h1 i,.hero-summary em,.section-main h2 em,
-.gallery-intro h1 em,.gallery-page .gallery-intro h1 em,.cycling-intro h2 em{color:#D88B7B}
+.gallery-intro h1 em,.gallery-page .gallery-intro h1 em,.cycling-intro h2 em{color:#0297DE}
 /* Less vertical whitespace and wider reading area */
 .shell{width:min(1350px,calc(100% - 104px))}
 .story-section .section-main{max-width:1160px}
@@ -306,3 +306,114 @@ html,body{background:#02070A!important;background-image:none!important}
 
 /* Highlight the homepage author in publication bylines. */
 .pub-authors .self-author{font-weight:700;color:#FFFFFF}
+
+/* Unified English typography and flat black-blue-white colors */
+:root{
+  --title-font:Aptos,"Aptos Display","Segoe UI",Arial,sans-serif;
+  --body-font:"Times New Roman",Times,serif;
+  --serif:var(--title-font);
+  --sans:var(--body-font);
+  --label:var(--body-font);
+  --pink:#0297DE;--coral:#0297DE;--lilac:#0297DE;
+  --rose-ink:#0297DE;--rose-soft:#0297DE;
+  --text:#FFFFFF;--muted:#FFFFFF;
+  --bg:#02070A;--bg2:#02070A;
+}
+html,body{background:#02070A!important;background-image:none!important;color:#FFFFFF}
+body,body p,body a,body button,body summary,body input,body textarea,
+.hero-affiliation,.hero-summary,.statement,.news-card>p,
+.hometown-content p,.hometown-content p+p,.cycling-intro p,.gallery-intro>p,
+.pub-authors,.pub-venue,.pub-date,.award-row p,.section-note,
+.corner-menu-panel a,.corner-menu-trigger,.corner-menu-feature{
+ font-family:var(--body-font)
+}
+body h1,body h2,body h3,body h4,body h5,body h6,
+.brand-name,.footer-heading,.cta-title,.gallery-cta .cta-title,
+.empty-album span{
+ font-family:var(--title-font)
+}
+/* Chinese glyphs retain their calligraphic language-specific fallback. */
+.brand-chinese,.chinese-name{font-family:"Ma Shan Zheng","KaiTi","STKaiti",cursive}
+.brand-name{font-family:var(--title-font);font-weight:700;color:#FFFFFF}
+.hero h1{
+ font-family:var(--title-font);
+ font-size:clamp(46px,5vw,70px);
+ font-weight:700;
+ line-height:1.12;
+ letter-spacing:-.04em;
+ color:#FFFFFF
+}
+.hero h1 i{font-family:inherit;font-style:italic;font-weight:700;font-size:1em;color:#0297DE}
+.hero .hero-affiliation{
+ font-family:var(--body-font);
+ font-style:normal;
+ font-weight:400;
+ font-size:clamp(17px,1.65vw,21px);
+ color:#FFFFFF
+}
+.hero .hero-summary{
+ font-family:var(--body-font);
+ font-style:italic;
+ font-weight:400;
+ font-size:clamp(23px,2.4vw,30px);
+ line-height:1.38;
+ color:#FFFFFF
+}
+.hero .hero-summary em{
+ font-family:inherit;
+ font-style:italic;
+ font-weight:700;
+ color:#0297DE
+}
+.section-main h2,.gallery-intro h1,.country-head h2,.cycling-intro h2{
+ font-family:var(--title-font);
+ font-weight:700;
+ color:#FFFFFF
+}
+.section-main h2 em,.gallery-intro h1 em,
+.gallery-page .gallery-intro h1 em,.cycling-intro h2 em,
+.footer-heading em,.news-card>p em{
+ color:#0297DE;
+ font-style:italic
+}
+.section-main h2 em,.gallery-intro h1 em,.cycling-intro h2 em{font-weight:700}
+.brand-chinese,.chinese-name,.title-dot,.eyebrow,.section-topline,
+.timeline-date,.award-row span,.pub-date,.pub-header span,
+.news-card .news-date,.news-mark,.country-index,.country-head p,
+.city-card-title span,.cta-overline,.town-coordinate{color:#0297DE}
+.hero-affiliation,.hero-subline,.hero-secondary-links,.hero-secondary-links a,
+.statement,.timeline-row p,.timeline-row .desc,.project-card p,
+.news-card>p,.news-card .news-caption,.pub h4,.pub-authors,.pub-venue,.pub-venue em,
+.hometown-content p,.hometown-content p+p,.gallery-intro>p,.cycling-intro p,
+.gallery-bottom-note,.gallery-meta,.footer-sub,.footer-links,.footer-bottom,
+.footer-bottom a,.section-note,.advisor-block p,.award-row p{color:#FFFFFF}
+.pub h4,.project-card h3,.timeline-row h3,.city-card-title h3,
+.advisor-block h3,.pub-header h3,.footer-heading{
+ font-family:var(--title-font);
+ font-weight:700;
+ color:#FFFFFF
+}
+.pub-authors .self-author{font-weight:700;color:#FFFFFF}
+.pub-venue em{font-style:italic}
+.news-card>p:not(.news-date):not(.news-caption),
+.statement,.hometown-content p,.cycling-intro p{font-family:var(--body-font)}
+.cycling-intro p{font-style:normal}
+.soft-button{background:#0297DE;color:#02070A;border-color:#0297DE;font-family:var(--body-font);font-weight:700}
+.soft-button:hover{background:#FFFFFF;color:#02070A}
+.inline-link,.section-note a,.quiet-link,.advisor-block a,.town-link,
+.footer-links a,.footer-bottom a{color:#FFFFFF}
+.inline-link:hover,.section-note a:hover,.quiet-link:hover,.advisor-block a:hover,
+.town-link:hover,.footer-links a:hover,.footer-bottom a:hover{color:#0297DE}
+.corner-menu-feature,.corner-menu-heading,.trigger-plus{color:#0297DE}
+.corner-menu-panel a:hover,.corner-menu-panel a>span:first-child{color:#0297DE}
+.project-card,.news-card,.hometown-panel,.advisor-block,
+.empty-album,.cycling-empty,.gallery-cta,.site-footer{
+ background:#06141D!important;
+ background-image:none!important
+}
+.ambient,.ambient-one,.hometown-glow{display:none!important}
+@media(max-width:760px){
+ .hero h1{font-size:clamp(36px,7.7vw,54px)}
+ .hero .hero-summary{font-size:clamp(22px,6vw,29px)}
+ .hero .hero-affiliation{font-size:17px}
+}
