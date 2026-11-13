@@ -66,3 +66,7 @@ The previous ~12 MB `site/assets/homepage.png` was removed from the current bran
 
 ## Typography
 Typography is restored to the exact previous setup of commit 1db60ed: the original style.css and Google Fonts imports (Cormorant Garamond, DM Sans, and Ma Shan Zheng). The separate portraits-and-cycling.css supplies only the newly added photo/cycling layout. Existing italic treatments are preserved.
+
+## Sapphire / Ocean / Neon Jade palette (November 2026)
+The design uses Sapphire Blue `#0042AC` for the base, Ocean Blue `#00D3FB` for gradients, Neon Jade `#83FD80` for highlights and white for text. `site/assets/sapphire-ocean.css` contains color-only overrides on both the academic homepage and Photography Gallery, keeping the prior font typography and italics intact.
+The homepage now references `site/assets/homepage.png` directly (uploaded, approximately 1 MB); the earlier `homepage.jpg` was removed from the current branch.
