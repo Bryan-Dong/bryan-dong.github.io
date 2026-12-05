@@ -1,5 +1,7 @@
 # Bingchen (Bryan) Dong — Academic Homepage
 
-A private-source academic portfolio built for GitHub Pages. Website source lives in `site/`; photo collections are organized by country and city under `site/assets/photos/`.
+Source repository for [Bingchen (Bryan) Dong's academic homepage](https://bryan-dong.github.io/).
 
-The repository is intentionally **private**. Publishing is controlled separately in GitHub Pages settings. Detailed documentation will be added with the website files.
+The static website is located in `site/`. Travel and cycling photographs are organized under `site/assets/photos/`, and the gallery index is rebuilt automatically by `scripts/build_gallery.py` during deployment.
+
+The website is deployed through GitHub Actions using `.github/workflows/publish-pages.yml`, which publishes only the `site/` directory. Repository visibility is managed separately in GitHub repository settings.
